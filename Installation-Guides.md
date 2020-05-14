@@ -11,7 +11,7 @@ Car: Honda Civic 2017
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zmuWNfJ-wDQ/mqdefault.jpg)](http://www.youtube.com/watch?v=zmuWNfJ-wDQ)
 
-Car: Toyota Corolla 2020
-Creator: Logan LeGrand
+* Car: Toyota Corolla 2020
+* Creator: Logan LeGrand
 
 ---
