@@ -12,7 +12,7 @@ Lane Departure Alert | LDA | Notifies the driver when they go over a lane line. 
 
 For make-specific terms, [go to their perspective wiki page](https://github.com/VirtuallyChris/wikitest/wiki#vehicle-specific-information).
 
-Term | Abreviation | Definition
+Term | Abbreviation | Definition
 --- | --- | ---
 Controller Area Network | CAN, CAN bus | A message-based protocol that provides a standardized way for ECUs to communicate with each other.
 Electronic Control Unit | ECU | Any embedded system in automotive electronics that controls one or more of the electrical systems or subsystems in a vehicle.
