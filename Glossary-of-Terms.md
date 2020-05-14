@@ -10,7 +10,7 @@ Lane Departure Alert | LDA | Notifies the driver when they go over a lane line. 
 
 # car terms
 
-For make-specific terms, go to their perspective wiki-page.
+For make-specific terms, [go to their perspective wiki page](https://github.com/VirtuallyChris/wikitest/wiki#vehicle-specific-information).
 
 Term | Abreviation | Definition
 --- | --- | ---
