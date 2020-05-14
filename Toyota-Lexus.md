@@ -2,6 +2,6 @@ kljdsffdskhj
 
 # Community Features
 
-## Toyota pedal
+## comma pedal
 
 ## SDSU / SmartenedDSU
