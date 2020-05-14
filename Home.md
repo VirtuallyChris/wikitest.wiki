@@ -2,7 +2,7 @@
 
 # Quick Start
 * [Installing openpilot on comma two](https://github.com/VirtuallyChris/wikitest/wiki/Installing-openpilot)
-* [Comma two setup guides](https://github.com/VirtuallyChris/wikitest/wiki/Installation-Guides)
+* [Comma two installation guides](https://github.com/VirtuallyChris/wikitest/wiki/Installation-Guides)
 * [Frequently asked questions](https://github.com/VirtuallyChris/wikitest/wiki/FAQ)
 * [Glossary of terms](https://github.com/VirtuallyChris/wikitest/wiki/Glossary-of-Terms)
 
