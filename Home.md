@@ -2,8 +2,8 @@
 
 # Quick Start
 * [Installing openpilot on comma two](https://github.com/VirtuallyChris/wikitest/wiki/Installing-openpilot)
-* Comma two setup guides
-* Frequently asked questions
+* [Comma two setup guides](https://github.com/VirtuallyChris/wikitest/wiki/Installation-Guides)
+* [Frequently asked questions](https://github.com/VirtuallyChris/wikitest/wiki/FAQ)
 
 # Vehicle Specific Information
 Find out specific vehicle limitations, or modifications that members of the community make to their cars for them to work better with openpilot.
