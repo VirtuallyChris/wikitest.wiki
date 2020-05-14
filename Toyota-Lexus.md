@@ -2,6 +2,8 @@
 
 The best supported make of cars for openpilot.
 
+# Limitations
+
 # Community Features
 
 ## comma pedal
