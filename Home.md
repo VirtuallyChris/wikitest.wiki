@@ -19,4 +19,3 @@ Find out specific vehicle limitations, or modifications that members of the comm
 * Nissan
 * Mazda
 * Ford
-* Tesla
