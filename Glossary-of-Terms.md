@@ -1,0 +1,17 @@
+# openpilot terms
+Term | Abreviation | Definition
+--- | --- | ---
+Adaptive Cruise Control | ACC | An available cruise control system for road vehicles that automatically adjusts the vehicle speed to maintain a safe distance from vehicles ahead. As of 2019, it also called by 20 unique names that describe that basic functionality. This is also known as Dynamic cruise control.
+Advanced Driver-Assistance Systems | ADAS | Electronic systems that aid a vehicle driver while driving.
+Lane Change Assist | LCA | Activate the turn signal and gently nudge the wheel in the direction you wish to travel to when it's safe. Change lanes while always paying attention.
+Automatic Lane Centering | ALC | The system that keeps the car centered in the lane while openpilot is engaged.
+
+# car terms
+Term | Abreviation | Definition
+--- | --- | ---
+Controller Area Network | CAN, CAN bus | A message-based protocol that provides a standardized way for ECUs to communicate with each other.
+Electronic Control Unit | ECU | Any embedded system in automotive electronics that controls one or more of the electrical systems or subsystems in a vehicle.
+Electric Power Steering | EPS | Uses an electric motor to assist the driver of a vehicle. Sensors detect the position and torque of the steering column, and a computer module applies assistive torque via the motor, which connects to either the steering gear or steering column.
+On-Board Diagnostics Connector | OBD-II, OBD-II port | OBD systems give the vehicle owner or repair technician access to the status of the various vehicle sub-systems. The comma power v2 uses this port to provide constant power to the comma two as well as accesses the diagnostic bus for FW query.
+Pre-Collision System | PCS | Uses an integrated forward-facing camera and grille mounted radar system designed to help mitigate or avoid a potential collision with another vehicle or pedestrian. If this system is in your car, it should remain active even while using openpilot.
+Automatic Emergency Braking | AEB | When about to hit another vehicle or pedestrian, the car will provide braking assist to lessen the impact of a crash. If this system is in your car, it should remain active even while using openpilot.
