@@ -1,4 +1,4 @@
-![communitywiki](https://user-images.githubusercontent.com/37757984/81886337-47efaa00-9551-11ea-89a9-876d32273f53.jpeg)
+![communitywiki](https://user-images.githubusercontent.com/37757984/81886642-13c8b900-9552-11ea-8dce-0258a695defa.jpeg)
 
 # Quick Start
 * [Installing openpilot on comma two](https://github.com/VirtuallyChris/wikitest/wiki/Installing-openpilot)
