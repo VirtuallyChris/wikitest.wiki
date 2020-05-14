@@ -1,4 +1,4 @@
-[◄ Back](https://github.com/VirtuallyChris/wikitest/wiki)
+[◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
 ## Official Installation Guide
 | Video           | Car           | Creator        |
