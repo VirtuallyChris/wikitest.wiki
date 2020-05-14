@@ -5,7 +5,7 @@
 * Comma two setup guides
 * Frequently asked questions
 
-## Vehicle Specific Information
+# Vehicle Specific Information
 Find out specific vehicle limitations, or modifications that members of the community make to their cars for them to work better with openpilot.
 ## Supported Makes
 * [Honda / Acura](https://github.com/VirtuallyChris/wikitest/wiki/Honda-Acura)
