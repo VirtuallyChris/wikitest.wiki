@@ -3,7 +3,11 @@
 
 ## comma pedal
 
+Allows Toyotas without full-range cruise control to gain stop-and-go using openpilot.
+
 ## SDSU / SmartenedDSU
+
+Upgrades the Driver Support Unit to passthrough AEB and enable openpilot to control longitudinal.
 
 # Toyota-Specific Terms
 Term | Abreviation | Definition
