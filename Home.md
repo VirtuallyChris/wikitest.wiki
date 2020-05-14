@@ -5,6 +5,6 @@
 * Comma two setup guides
 * Frequently asked questions
 
-## Vehicle - Specific Information
-* Acura
+## Vehicle Specific Information
+* Honda-Acura
 * 
