@@ -1,6 +1,6 @@
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 # openpilot terms
-Term | Abreviation | Definition
+Term | Abbreviation | Definition
 --- | --- | ---
 Adaptive Cruise Control | ACC | An available cruise control system for road vehicles that automatically adjusts the vehicle speed to maintain a safe distance from vehicles ahead.
 Advanced Driver-Assistance Systems | ADAS | Electronic systems that aid the driver.
