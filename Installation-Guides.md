@@ -1,6 +1,9 @@
 
 # Official Installation Guide
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lcjqxCymins/mqdefault.jpg)](http://www.youtube.com/watch?v=lcjqxCymins)
+| Video           | Car           | Creator        |
+|:-------------:|:-------------:|:----------------:|
+| [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lcjqxCymins/mqdefault.jpg)](http://www.youtube.com/watch?v=lcjqxCymins) | Honda Civic 2017 | comma |
+
 
 Car: Honda Civic 2017
 
