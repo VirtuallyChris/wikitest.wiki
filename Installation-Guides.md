@@ -8,6 +8,3 @@ Car: Honda Civic 2017
 | Video           | Car           | Creator        |
 |:-------------:|:-------------:|:----------------:|
 | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zmuWNfJ-wDQ/mqdefault.jpg)](http://www.youtube.com/watch?v=zmuWNfJ-wDQ) | Toyota Corolla 2020 | Logan LeGrand |
-
-
----
