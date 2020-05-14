@@ -9,6 +9,9 @@ Automatic Lane Centering | ALC | The system that keeps the car centered in the l
 Lane Departure Alert | LDA | Notifies the driver when they go over a lane line. openpilot replaces the car's stock LDA system with its own.
 
 # car terms
+
+For make-specific terms, go to their perspective wiki-page.
+
 Term | Abreviation | Definition
 --- | --- | ---
 Controller Area Network | CAN, CAN bus | A message-based protocol that provides a standardized way for ECUs to communicate with each other.
