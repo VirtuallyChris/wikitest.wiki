@@ -9,7 +9,7 @@ One of the best supported makes for openpilot.
 Allows Nidec Hondas without full-range cruise control to gain stop-and-go using openpilot with a device plugged into the gas pedal.
 
 # Honda-Specific Terms
-Term | Abreviation | Definition
+Term | Abbreviation | Definition
 --- | --- | ---
 Honda Sensing | Sensing | What Honda calls their ADAS system which provides things such as adaptive cruise control and lane keeping assist.
 Honda Bosch | Bosch | Bosch is a company Honda uses to provide their ADAS systems. Bosch cars don't support openpilot longitudinal, but often can steer down to a lower mph.
