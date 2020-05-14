@@ -3,7 +3,7 @@
 
 ## comma pedal
 
-Allows Toyotas without full-range cruise control to gain stop-and-go using openpilot.
+Allows Toyotas without full-range cruise control to gain stop-and-go using openpilot via an interceptor.
 
 ## SDSU / SmartenedDSU
 
