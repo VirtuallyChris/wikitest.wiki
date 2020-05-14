@@ -6,7 +6,7 @@ kljdsffdskhj
 
 ## SDSU / SmartenedDSU
 
-# Toyota-specific terms
+# Toyota-Specific Terms
 Term | Abreviation | Definition
 --- | --- | ---
 Driver Support Unit | DSU | This embedded system implements cruise control and Automatic Emergency Braking in some Toyota cars.
