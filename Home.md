@@ -13,9 +13,9 @@ Find out specific vehicle limitations, or modifications that members of the comm
 * [Toyota / Lexus](https://github.com/VirtuallyChris/wikitest/wiki/Toyota-Lexus)
 
 ## Community Supported Brands
-* Hyundai / Kia / Genesis
-* Subaru
-* GM
+* [Hyundai / Kia / Genesis](https://github.com/VirtuallyChris/wikitest/wiki/Hyundai-Kia-Genesis)
+* [Subaru](https://github.com/VirtuallyChris/wikitest/wiki/Subaru)
+* [GM](https://github.com/VirtuallyChris/wikitest/wiki/GM)
 * Nissan
 * Mazda
 * Ford
