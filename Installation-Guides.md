@@ -9,11 +9,11 @@ Car: Honda Civic 2017
 
 ---
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zmuWNfJ-wDQ/mqdefault.jpg)](http://www.youtube.com/watch?v=zmuWNfJ-wDQ)
+
 
 | Car | Creator | Hardware |
 | ------------- |:-------------:| -----:|
-| Toyota Corolla 2020 | Logan LeGrand | $1600 |
+| [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zmuWNfJ-wDQ/mqdefault.jpg)](http://www.youtube.com/watch?v=zmuWNfJ-wDQ) | Toyota Corolla 2020 | Logan LeGrand |
 
 
 ---
