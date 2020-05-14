@@ -1,5 +1,7 @@
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
+One of the best supported makes for openpilot.
+
 # Community Features
 
 ## comma pedal
