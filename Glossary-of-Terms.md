@@ -2,7 +2,7 @@
 # openpilot terms
 Term | Abreviation | Definition
 --- | --- | ---
-Adaptive Cruise Control | ACC | An available cruise control system for road vehicles that automatically adjusts the vehicle speed to maintain a safe distance from vehicles ahead. As of 2019, it also called by 20 unique names that describe that basic functionality. This is also known as Dynamic cruise control.
+Adaptive Cruise Control | ACC | An available cruise control system for road vehicles that automatically adjusts the vehicle speed to maintain a safe distance from vehicles ahead.
 Advanced Driver-Assistance Systems | ADAS | Electronic systems that aid a vehicle driver while driving.
 Lane Change Assist | LCA | Activate the turn signal and gently nudge the wheel in the direction you wish to travel to when it's safe. Change lanes while always paying attention.
 Automatic Lane Centering | ALC | The system that keeps the car centered in the lane while openpilot is engaged.
