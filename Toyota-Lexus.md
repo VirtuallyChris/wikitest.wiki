@@ -13,7 +13,7 @@ Allows Toyotas without full-range cruise control to gain stop-and-go using openp
 Upgrades the Driver Support Unit to passthrough AEB and enable openpilot to control longitudinal.
 
 # Toyota-Specific Terms
-Term | Abreviation | Definition
+Term | Abbreviation | Definition
 --- | --- | ---
 Driver Support Unit | DSU | This embedded system implements cruise control and Automatic Emergency Braking in some Toyota cars.
 Toyota Safety Sense 2 | TSS-2 | TSS 2.0 builds on the previous TSS-C and TSS-P suites, and consists of six active safety and driver assistance systems: PCS, DRCC, LDA, AHB, RSA, and LTA. It has a better angle sensor, and supports full range ACC on all openpilot compatible models.
