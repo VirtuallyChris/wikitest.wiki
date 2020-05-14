@@ -3,7 +3,7 @@
 Term | Abreviation | Definition
 --- | --- | ---
 Adaptive Cruise Control | ACC | An available cruise control system for road vehicles that automatically adjusts the vehicle speed to maintain a safe distance from vehicles ahead.
-Advanced Driver-Assistance Systems | ADAS | Electronic systems that aid a vehicle driver while driving.
+Advanced Driver-Assistance Systems | ADAS | Electronic systems that aid the driver.
 Lane Change Assist | LCA | Activate the turn signal and gently nudge the wheel in the direction you wish to travel to when it's safe. Change lanes while always paying attention.
 Automatic Lane Centering | ALC | The system that keeps the car centered in the lane while openpilot is engaged.
 Lane Departure Alert | LDA | Notifies the driver when they go over a lane line. openpilot replaces the car's stock LDA system with its own.
