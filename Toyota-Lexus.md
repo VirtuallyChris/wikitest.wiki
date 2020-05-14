@@ -4,6 +4,8 @@ The best supported make of cars for openpilot.
 
 # Limitations
 
+Non-DSU Toyotas
+
 # Community Features
 
 ## comma pedal
