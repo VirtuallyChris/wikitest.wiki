@@ -1,4 +1,4 @@
-# Harness Types
+# Harness Guide
 
 ## Hyundai A
 
