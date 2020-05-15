@@ -35,7 +35,3 @@ This connector is black with a white plug, and has unique notches being flush wi
 ---
 
 # Limitations
-
-
-# Community Features
-
