@@ -9,7 +9,7 @@ Before purchasing for an unsupported vehicle, make sure you are purchasing the c
 ---
 ![Hyundai A](https://user-images.githubusercontent.com/37757984/82007923-4d67f580-9620-11ea-8e5f-8167e2051f02.png)
 
-This connector is black, and has a more square shape than the rest. It is also 6 holes across rather than 8.
+This connector has a more square shape than the rest. It is also 6 holes across rather than 8.
 
 ---
 ![Hyundai B](https://user-images.githubusercontent.com/37757984/82008019-7daf9400-9620-11ea-8067-e5bd784b5a00.png)
