@@ -1,6 +1,4 @@
-hjg
 
-# Harness Types
 
 ## Hyundai A
 
