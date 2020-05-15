@@ -1,15 +1,27 @@
 # Harness Guide
 
 Before purchasing for an unsupported vehicle, make sure you are purchasing the correct harness.
+---
+![Hyundai A](https://user-images.githubusercontent.com/37757984/82007923-4d67f580-9620-11ea-8e5f-8167e2051f02.png)
 
-## Hyundai A
+This connector is black, and has a more square shape than the rest. It is also 6 holes across rather than 8.
 
-This harness is distinct in that it's a more square shape than the rest.
+---
+![Hyundai B](https://user-images.githubusercontent.com/37757984/82008019-7daf9400-9620-11ea-8067-e5bd784b5a00.png)
 
-## Hyundai B
+This connector is white, and has unique notches evenly in from the sides. It is identical to Hyundai C; except the wiring.
 
-## Hyundai C
+---
+![Hyundai C](https://user-images.githubusercontent.com/37757984/82008212-eb5bc000-9620-11ea-8d03-fdf21ed5149e.png)
 
-## Hyundai D
+This connector is white, and has unique notches evenly in from the sides. It is identical to Hyundai B; except the wiring.
 
-## Hyundai E
+---
+![Hyundai D](https://user-images.githubusercontent.com/37757984/82008225-f151a100-9620-11ea-9efe-4093365392a7.png)
+
+This connector is light grey, and has unique notches with the left notch being flush with the left of the connector, while the right notch is inward.
+
+---
+![Hyundai E](https://user-images.githubusercontent.com/37757984/82008239-f7e01880-9620-11ea-9078-aafbeec1879f.png)
+
+This connector is black with a white plug side, and has unique notches being flush with the sides of the connector.
