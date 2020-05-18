@@ -36,3 +36,5 @@ This connector is black with a white plug, and has unique notches being flush wi
 ---
 
 # Limitations
+
+openpilot currently only controls steering on these models. Longitudinal control is provided by the stock system that came with the car.
