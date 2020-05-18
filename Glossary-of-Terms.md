@@ -1,3 +1,5 @@
+![Glossary of Terms](https://user-images.githubusercontent.com/37757984/82257075-438a0f00-990c-11ea-8480-447f94567c73.jpg)
+
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 # openpilot terms
 Term | Abbreviation | Definition
