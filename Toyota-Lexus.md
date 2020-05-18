@@ -4,25 +4,25 @@
 
 The best supported make of cars for openpilot.
 
-## Limitations
+# Limitations
 
 Non-DSU Toyotas
 
-## Community Features
+# Community Features
 
-### comma pedal
+## comma pedal
 
 Allows Toyotas without full-range cruise control to gain stop-and-go using openpilot with a device plugged into the gas pedal.
 
-### SDSU / SmartenedDSU
+## SDSU / SmartenedDSU
 
 Upgrades the Driver Support Unit to passthrough AEB and enable openpilot longitudinal control.
 
-### Zorro Steering Sensor (ZSS)
+## Zorro Steering Sensor (ZSS)
 
 Upgrades TSSP cars with a better angle sensor which allows more accurate steering with openpilot.
 
-## Toyota-Specific Terms
+# Toyota-Specific Terms
 Term | Abbreviation | Definition
 --- | --- | ---
 Driver Support Unit | DSU | This embedded system implements cruise control and Automatic Emergency Braking in some Toyota cars.
