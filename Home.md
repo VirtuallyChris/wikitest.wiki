@@ -7,7 +7,7 @@
 * [Glossary of terms](https://github.com/VirtuallyChris/wikitest/wiki/Glossary-of-Terms)
 
 # Vehicle Information
-Find out specific vehicle limitations and modifications that members of the community have made to their cars for a better openpilot experience.
+Find out specific vehicle limitations and modifications that members of the community make to their cars for a better openpilot experience.
 ### Supported Brands
 * [Honda / Acura](https://github.com/VirtuallyChris/wikitest/wiki/Honda-Acura)
 * [Toyota / Lexus](https://github.com/VirtuallyChris/wikitest/wiki/Toyota-Lexus)
@@ -21,3 +21,8 @@ Find out specific vehicle limitations and modifications that members of the comm
 * Mazda
 
 # Development
+### Getting Started
+* SSH into your comma two
+* Fingerprinting your car
+
+### Advanced
