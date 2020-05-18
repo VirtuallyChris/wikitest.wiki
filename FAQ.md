@@ -4,7 +4,7 @@
 
 The official comma FAQ is found here [comma.ai/faq](https://comma.ai/faq)
 
-## What is lateral?
-### Bee boo bop
-## What is longitudinal?
-### Bee boo bop
+## What is lateral control?
+### In openpilot, lateral control means that openpilot can control your steering wheel.
+## What is longitudinal control?
+### In openpilot, longitudinal control means that openpilot can control gas and brake. If a car uses stock longitudinal control, that means the stock system that came with you car is in control.
