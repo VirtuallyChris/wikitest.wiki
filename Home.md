@@ -8,11 +8,11 @@
 
 # Vehicle Specific Information
 Find out specific vehicle limitations and modifications that members of the community have made to their cars for a better openpilot experience.
-## Supported Brands
+### Supported Brands
 * [Honda / Acura](https://github.com/VirtuallyChris/wikitest/wiki/Honda-Acura)
 * [Toyota / Lexus](https://github.com/VirtuallyChris/wikitest/wiki/Toyota-Lexus)
 
-## Community Supported Brands
+### Community Supported Brands
 * [Hyundai / Kia / Genesis](https://github.com/VirtuallyChris/wikitest/wiki/Hyundai-Kia-Genesis)
 * [Subaru](https://github.com/VirtuallyChris/wikitest/wiki/Subaru)
 * [Volkswagen](https://github.com/VirtuallyChris/wikitest/wiki/Volkswagen)
