@@ -16,7 +16,7 @@ Allows Toyotas without full-range cruise control to gain stop-and-go using openp
 
 ## SDSU / SmartenedDSU
 
-Upgrades the Driver Support Unit to passthrough AEB and enable openpilot to control longitudinal.
+Upgrades the Driver Support Unit to passthrough AEB and enable openpilot longitudinal control.
 
 ## Zorro Steering Sensor
 
