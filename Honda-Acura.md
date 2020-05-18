@@ -20,4 +20,5 @@ Honda Nidec | Nidec | Nidec is a company Honda uses to provide their ADAS system
 # Limitations
 
 openpilot currently controls only steering on Bosch models. Longitudinal control is provided by the stock system that came with those cars.
+
 Depending on the model, openpilot will not support stop and go.
