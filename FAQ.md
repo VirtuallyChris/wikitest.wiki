@@ -1,4 +1,4 @@
-![FAQ](https://user-images.githubusercontent.com/37757984/82256357-0e30f180-990b-11ea-993d-7e1e5384f50a.jpg)
+![FAQ](https://user-images.githubusercontent.com/37757984/82256618-839cc200-990b-11ea-8896-c2928c2ef3ff.jpg)
 
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
