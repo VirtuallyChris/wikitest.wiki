@@ -6,7 +6,7 @@
 * [Frequently asked questions](https://github.com/VirtuallyChris/wikitest/wiki/FAQ)
 * [Glossary of terms](https://github.com/VirtuallyChris/wikitest/wiki/Glossary-of-Terms)
 
-# Vehicle Information
+## Vehicle Information
 Find out specific vehicle limitations and modifications that members of the community have made to their cars for a better openpilot experience.
 ### Supported Brands
 * [Honda / Acura](https://github.com/VirtuallyChris/wikitest/wiki/Honda-Acura)
