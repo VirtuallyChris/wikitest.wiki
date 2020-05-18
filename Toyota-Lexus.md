@@ -18,12 +18,14 @@ Allows Toyotas without full-range cruise control to gain stop-and-go using openp
 
 Upgrades the Driver Support Unit to passthrough AEB and enable openpilot longitudinal control.
 
-### Zorro Steering Sensor
+### Zorro Steering Sensor (ZSS)
+
+Upgrades TSSP cars with a better angle sensor which allows more accurate steering with openpilot.
 
 ## Toyota-Specific Terms
 Term | Abbreviation | Definition
 --- | --- | ---
 Driver Support Unit | DSU | This embedded system implements cruise control and Automatic Emergency Braking in some Toyota cars.
-Toyota Safety Sense 2 | TSS-2 | TSS 2.0 builds on the previous TSS-C and TSS-P suites, and consists of six active safety and driver assistance systems: PCS, DRCC, LDA, AHB, RSA, and LTA. It has a better angle sensor, and supports full range ACC on all openpilot compatible models.
+Toyota Safety Sense 2 | TSS2 | TSS2 builds on the previous TSS-C and TSS-P suites, and consists of six active safety and driver assistance systems: PCS, DRCC, LDA, AHB, RSA, and LTA. It has a better angle sensor, and supports full range ACC on all openpilot compatible models.
 Toyota Safety Sense P | TSSP | An advanced active safety package for mid-size and large vehicles, and consists of six active safety and driver assistance systems: PCS, LDA, and AHB. Includes a DSU which does ACC and AEB.
 Toyota Safety Sense C | TSSC | An advanced active safety package for compact vehicles, and consists of six active safety and driver assistance systems: PCS, DRCC, LDA, and AHB. It does not feature lane keep assist, thus is not compatible with openpilot.
