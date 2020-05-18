@@ -35,6 +35,11 @@ This connector is black with a white plug, and has unique notches being flush wi
 
 ---
 
+# Hyundai-Specific Terms
+Term | Abbreviation | Definition
+--- | --- | ---
+Smart Cruise Control | SCC | A fancy way to say ACC.
+
 # Limitations
 
 openpilot currently only controls steering on these models. Longitudinal control is provided by the stock system that came with the car.
