@@ -2,3 +2,4 @@
 
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
+**This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
