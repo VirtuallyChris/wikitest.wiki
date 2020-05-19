@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
-**This brand is community supported. This means this make is are not verified by comma to meet their safety model. They are only available after enabling the toggle in Settings->Developer->Enable Community Features.**
+**This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
 
 
 
