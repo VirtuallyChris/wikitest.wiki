@@ -23,8 +23,8 @@ Find out specific vehicle limitations and modifications that members of the comm
 # Development
 ### Getting Started
 * [SSH into your comma two](https://github.com/VirtuallyChris/wikitest/wiki/SSH)
-* Fingerprinting your car
+* [Fingerprinting your car]
 
 ### Advanced
-* Panda Flashing
-* Switching Forks
+* [Panda Flashing]
+* [Forks]
