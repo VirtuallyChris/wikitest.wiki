@@ -1,7 +1,7 @@
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
 ## Official Installation Guide
-| Video           | Car           | Creator        |
+| Video                           | Car                           | Creator                     |
 |:-------------:|:-------------:|:----------------:|
 | [![](https://img.youtube.com/vi/lcjqxCymins/mqdefault.jpg)](http://www.youtube.com/watch?v=lcjqxCymins) | Honda Civic 2017 | comma |
 
