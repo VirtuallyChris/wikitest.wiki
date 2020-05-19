@@ -2,7 +2,9 @@
 
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
-One of the newest supported make for openpilot.
+**This brand is community supported. This means this make is are not verified by comma to meet their safety model. They are only available after enabling the toggle in Settings->Developer->Enable Community Features.**
+
+
 
 # Harness Guide
 
