@@ -2,6 +2,6 @@
 
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
-VW cars have great potential thanks to the MQB platform.
+**This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
 
 # Limitations
