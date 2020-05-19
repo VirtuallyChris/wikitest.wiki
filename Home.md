@@ -26,3 +26,4 @@ Find out specific vehicle limitations and modifications that members of the comm
 * Fingerprinting your car
 
 ### Advanced
+* Panda Flashing
