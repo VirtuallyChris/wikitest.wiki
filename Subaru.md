@@ -5,3 +5,5 @@
 **This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
 
 # Limitations
+
+openpilot currently only controls steering on these models. Longitudinal control is provided by the stock system that came with the car.
