@@ -10,7 +10,7 @@ Used for all officially supported makes such as Honda, Toyota, and Hyundai.
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.
 ## Step 2 : Log into [useradmin](https://my.comma.ai/useradmin)
 Click your device, then click the most recent drive. Click the first segment (segment 0)
-$$ Step 3 : Find the firmware
+## Step 3 : Find the firmware
 Search the page for `carFw = [`
 
 # Fingerprinting 1.0
