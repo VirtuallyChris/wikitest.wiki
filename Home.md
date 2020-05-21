@@ -25,6 +25,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [SSH into your comma two](https://github.com/VirtuallyChris/wikitest/wiki/SSH)
 * [Fingerprinting your car]
 
-### Advanced
+### Advanced (Developers Only)
+* [Lateral Tuning]
 * [Panda Flashing]
-* [Forks]
+* [Custom Forks]
