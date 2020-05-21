@@ -4,12 +4,6 @@
 
 One of the best supported makes for openpilot.
 
-# Community Features
-
-## comma pedal
-
-Allows Nidec Hondas without full-range cruise control to gain stop-and-go using openpilot with a device plugged into the gas pedal.
-
 # Honda-Specific Terms
 Term | Abbreviation | Definition
 --- | --- | ---
@@ -22,3 +16,9 @@ Honda Nidec | Nidec | Nidec is a company Honda uses to provide their ADAS system
 Lateral (Steering) | Longitudinal (Gas and Brake)
 --- | ---
 Depending on the model, openpilot will stop steering below 3mph, or 12mph. Hondas suffer from low torque, so they can only make gradual turns on a highway. | openpilot currently controls only steering on Bosch models. Longitudinal control is provided by the stock system that came with those cars. Depending on the model, openpilot will not support stop and go.
+
+# Community Features
+
+## comma pedal
+
+Allows Nidec Hondas without full-range cruise control to gain stop-and-go using openpilot with a device plugged into the gas pedal.
