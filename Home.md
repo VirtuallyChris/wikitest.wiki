@@ -4,7 +4,7 @@
 * [Installing openpilot on comma two](https://github.com/VirtuallyChris/wikitest/wiki/Installing-openpilot)
 * [Comma two Installation Guides](https://github.com/VirtuallyChris/wikitest/wiki/Installation-Guides)
 * [Frequently Asked Questions](https://github.com/VirtuallyChris/wikitest/wiki/FAQ)
-* [Glossary of Terms](https://github.com/VirtuallyChris/wikitest/wiki/Glossary-of-Terms)
+* [Glossary](https://github.com/VirtuallyChris/wikitest/wiki/Glossary-of-Terms)
 
 # Vehicle Information
 Find out specific vehicle limitations and modifications that members of the community make to their cars for a better openpilot experience.
