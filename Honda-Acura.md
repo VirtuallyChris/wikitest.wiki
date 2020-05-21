@@ -5,6 +5,9 @@
 One of the best supported makes for openpilot.
 
 # Honda-Specific Terms
+
+For general terms, [go here](https://github.com/VirtuallyChris/wikitest/wiki/Glossary-of-Terms).
+
 Term | Abbreviation | Definition
 --- | --- | ---
 Honda Sensing | Sensing | What Honda calls their ADAS system which provides things such as adaptive cruise control and lane keeping assist.
