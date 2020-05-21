@@ -8,11 +8,11 @@
 
 # Vehicle Information
 Find out specific vehicle limitations and modifications that members of the community make to their cars for a better openpilot experience.
-### Supported Brands
+## Supported Brands
 * [Honda / Acura](https://github.com/VirtuallyChris/wikitest/wiki/Honda-Acura)
 * [Toyota / Lexus](https://github.com/VirtuallyChris/wikitest/wiki/Toyota-Lexus)
 
-### Community Supported Brands
+## Community Supported Brands
 * [Hyundai / Kia / Genesis](https://github.com/VirtuallyChris/wikitest/wiki/Hyundai-Kia-Genesis)
 * [Subaru](https://github.com/VirtuallyChris/wikitest/wiki/Subaru)
 * [Volkswagen](https://github.com/VirtuallyChris/wikitest/wiki/Volkswagen)
@@ -21,11 +21,11 @@ Find out specific vehicle limitations and modifications that members of the comm
 * Mazda
 
 # Development
-### Getting Started
+## Getting Started
 * [SSH Into Your comma two](https://github.com/VirtuallyChris/wikitest/wiki/SSH)
 * [Fingerprinting Your Car](https://github.com/VirtuallyChris/wikitest/wiki/Fingerprinting)
 
-### Advanced (Developers Only)
+## Advanced (Developers Only)
 * [Lateral Tuning]
 * [Panda Flashing]
 * [Custom Forks]
