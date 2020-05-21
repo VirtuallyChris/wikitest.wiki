@@ -26,6 +26,6 @@ Community guides that help you contribute to openpilot, or make your own modific
 * [Fingerprinting Your Car](https://github.com/VirtuallyChris/wikitest/wiki/Fingerprinting)
 
 ## Advanced (Developers Only)
-* [Lateral Tuning]
-* [Panda Flashing]
-* [Custom Forks]
+* [Lateral Tuning](https://github.com/VirtuallyChris/wikitest/wiki/Tuning)
+* [Panda Flashing](https://github.com/VirtuallyChris/wikitest/wiki/Panda-Flashing)
+* [Custom Forks](https://github.com/VirtuallyChris/wikitest/wiki/Forks)
