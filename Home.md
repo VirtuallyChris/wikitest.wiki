@@ -22,8 +22,8 @@ Find out specific vehicle limitations and modifications that members of the comm
 
 # Development
 ### Getting Started
-* [SSH into your comma two](https://github.com/VirtuallyChris/wikitest/wiki/SSH)
-* [Fingerprinting your car](https://github.com/VirtuallyChris/wikitest/wiki/Fingerprinting)
+* [SSH Into Your comma two](https://github.com/VirtuallyChris/wikitest/wiki/SSH)
+* [Fingerprinting Your Car](https://github.com/VirtuallyChris/wikitest/wiki/Fingerprinting)
 
 ### Advanced (Developers Only)
 * [Lateral Tuning]
