@@ -42,6 +42,14 @@ Term | Abbreviation | Definition
 --- | --- | ---
 Smart Cruise Control | SCC | A fancy way to say ACC.
 
-# Limitations
+# Capabilities
 
-openpilot currently only controls steering on these models. Longitudinal control is provided by the stock system that came with the car.
+## Lateral Control
+
+Control over the steering wheel.
+
+## Longitudinal Control
+
+Control over the gas and brakes.
+
+Longitudinal control is provided by the stock system that came with the car.
