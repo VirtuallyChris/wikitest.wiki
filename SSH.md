@@ -1,4 +1,4 @@
-![SSH](https://user-images.githubusercontent.com/37757984/82520738-beeceb80-9ad9-11ea-9d07-2105e86db3b4.jpg)
+![SSH into comma two](https://user-images.githubusercontent.com/37757984/82586797-0496cc00-9b4d-11ea-9e98-48d193cf38ff.jpg)
 
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
