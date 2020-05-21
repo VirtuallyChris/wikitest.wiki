@@ -18,7 +18,6 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Volkswagen](https://github.com/VirtuallyChris/wikitest/wiki/Volkswagen)
 * [Chevrolet / Buick / GMC / Cadillac](https://github.com/VirtuallyChris/wikitest/wiki/GM)
 * [Nissan](https://github.com/VirtuallyChris/wikitest/wiki/Nissan)
-* Mazda
 
 # Development
 Community guides that help you contribute to openpilot, or make your own modifications to the open source code.
