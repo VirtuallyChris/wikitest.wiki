@@ -1,6 +1,6 @@
-[◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
+![SSH](https://user-images.githubusercontent.com/37757984/82520738-beeceb80-9ad9-11ea-9d07-2105e86db3b4.jpg)
 
-# SSH into your comma two
+[◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
 You can download the id_rsa key [from the openpilot repo.](https://github.com/commaai/openpilot/blob/master/tools/ssh/key/id_rsa) With that key you can SSH in as root on port 8022. If you're using PuTTY, you'll need to convert that id_rsa (private key) into a .ppk (PuTTY Private Key)... no passwords needed.
 
