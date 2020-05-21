@@ -3,6 +3,9 @@
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
 # Toyota-Specific Terms
+
+For general terms, [go here](https://github.com/commaai/openpilot/wiki/Glossary-of-Terms).
+
 Term | Abbreviation | Definition
 --- | --- | ---
 Driver Support Unit | DSU | This embedded system implements cruise control and Automatic Emergency Braking in some Toyota cars.
