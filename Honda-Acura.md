@@ -2,8 +2,6 @@
 
 [◄ Home](https://github.com/VirtuallyChris/wikitest/wiki)
 
-One of the best supported makes for openpilot.
-
 # Honda-Specific Terms
 
 For general terms, [go here](https://github.com/VirtuallyChris/wikitest/wiki/Glossary-of-Terms).
