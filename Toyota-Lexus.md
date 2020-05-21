@@ -12,13 +12,17 @@ Toyota Safety Sense C | TSSC | An advanced active safety package for compact veh
 
 # Capabilities
 
-## Lateral
+## Lateral Control
+
+Control over the steering wheel.
 
 ### Torque
 
 ### Steering Sensor
 
-## Longitudinal
+## Longitudinal Control
+
+Control over the gas and brakes.
 
 ### DSU
 
