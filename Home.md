@@ -21,7 +21,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 * Mazda
 
 # Development
-Community guides that help you contribute to openpilot, or make your own modifications to the open sourced code.
+Community guides that help you contribute to openpilot, or make your own modifications to the open source code.
 ## Getting Started
 * [SSH Into Your comma two](https://github.com/VirtuallyChris/wikitest/wiki/SSH)
 * [Fingerprinting Your Car](https://github.com/VirtuallyChris/wikitest/wiki/Fingerprinting)
